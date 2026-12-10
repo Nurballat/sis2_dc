@@ -1,0 +1,26 @@
+{
+  "rows": 655,
+  "columns": 14,
+  "mean_magnitude": 4.776412213740458,
+  "median_depth_km": 10.0,
+  "depth_counts": {
+    "Shallow": 533,
+    "Intermediate": 97,
+    "Deep": 25
+  },
+  "magnitude_counts": {
+    "4.5-4.9": 503,
+    "5.0-5.9": 145,
+    "6.0+": 7
+  },
+  "busiest_date": "2025-01-07",
+  "busiest_day_events": 40,
+  "depth_magnitude_correlation": 0.0015429573367791696,
+  "strongest": {
+    "event_id": "us6000pi9w",
+    "date": "2025-01-07",
+    "place": "2025 Southern Tibetan Plateau Earthquake",
+    "magnitude": 7.1,
+    "depth_km": 10.0
+  }
+}

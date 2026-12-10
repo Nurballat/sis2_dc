@@ -1,0 +1,14 @@
+{
+  "run_id": "ad87f0dc-6614-4a39-b967-a93745832eca",
+  "before": 655,
+  "processed": 655,
+  "after_first_load": 655,
+  "added_first_load": 0,
+  "after_second_load": 655,
+  "added_second_load": 0,
+  "first_content_sha256": "919491d6574cfbdb56423734d7d99173e442a80bee121ec79105d48e5d30e7bc",
+  "second_content_sha256": "919491d6574cfbdb56423734d7d99173e442a80bee121ec79105d48e5d30e7bc",
+  "all_values_match": true,
+  "unique_ids": 655,
+  "integrity_check": "ok"
+}

@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>Nurbolat | Recorded pipeline evidence</title>
+<style>body{margin:0;background:#eef3f7;color:#16324f;font:16px -apple-system,Arial,sans-serif}main{max-width:1100px;margin:30px auto;padding:30px;background:white;border-radius:16px}h1{font-size:30px}.label{color:#16898b;font-weight:700}pre{background:#102639;color:#e7f6f7;padding:24px;line-height:1.8;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:10px}table{border-collapse:collapse;width:100%}td{padding:9px;border-bottom:1px solid #dae4eb}small{color:#536579}</style>
+<main><div class="label">SIS 2 · Tursyn Nurbolat · Individual project</div><h1>Recorded pipeline execution</h1>
+<p>USGS → real Kafka → Pandera → pandas / NumPy → SQLite → EDA</p>
+<small>Source: results/execution.txt. Run ID: ad87f0dc-6614-4a39-b967-a93745832eca</small>
+<pre>SIS 2 | Earthquake pipeline | Tursyn Nurbolat
+API: 655 real earthquake records (saved_api_snapshot)
+Kafka Producer: acknowledged 655 messages; offsets 655..1309
+Kafka Consumer: received 655 messages; SHA-256 matches
+Pandera: 655 valid, 0 invalid; negative tests 3/3 rejected
+Cleaning: 655 rows; duplicates removed=0; shallow M5+=127
+SQLite: 655 rows; second load adds 0; all values match; integrity=ok
+EDA: 3 figures from SQLite; mean magnitude=4.78; busiest date=2025-01-07
+VERIFIED: 12/12 checks passed
+Counts: collected=655, published=655, consumed=655, valid=655, invalid=0, cleaned=655, stored=655
+</pre><h2>Verification: 12/12</h2><table><tr><td>at_least_200_records</td><td>PASS</td></tr><tr><td>same_run_id</td><td>PASS</td></tr><tr><td>kafka_counts_match</td><td>PASS</td></tr><tr><td>kafka_contents_match</td><td>PASS</td></tr><tr><td>validation_counts_balance</td><td>PASS</td></tr><tr><td>cleaning_counts_balance</td><td>PASS</td></tr><tr><td>stored_count_matches</td><td>PASS</td></tr><tr><td>database_has_unique_ids</td><td>PASS</td></tr><tr><td>database_all_values_match_csv</td><td>PASS</td></tr><tr><td>database_unchanged_after_second_load</td><td>PASS</td></tr><tr><td>sqlite_integrity_ok</td><td>PASS</td></tr><tr><td>three_negative_tests_detected</td><td>PASS</td></tr></table>
+<p><small>This view displays saved execution output. It does not run or simulate the Broker.</small></p></main>

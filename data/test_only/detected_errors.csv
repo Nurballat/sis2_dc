@@ -1,0 +1,4 @@
+schema_context,column,check,check_number,failure_case,index
+Column,time_utc,valid_January_2025_UTC,1,2025-01-99T12:00:00.000Z,1
+Column,magnitude,range_4.5_10,1,-2.0,0
+Column,latitude,range_-90_90,1,150.0,2

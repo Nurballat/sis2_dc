@@ -1,0 +1,15 @@
+,dtype
+event_id,object
+time_utc,object
+place,object
+magnitude,float64
+depth_km,float64
+latitude,float64
+longitude,float64
+mag_type,object
+status,object
+date,object
+day,int64
+depth_group,object
+magnitude_group,object
+is_strong,int64

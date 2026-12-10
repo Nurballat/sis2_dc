@@ -1,0 +1,128 @@
+event_id,time_utc,place,magnitude,depth_km,latitude,longitude,mag_type,status,date,day,depth_group,magnitude_group,is_strong
+us6000pgsd,2025-01-01T04:39:18.208Z,"153 km S of Isangel, Vanuatu",5.5,22.0,-20.9273,169.3819,MWW,reviewed,2025-01-01,1,Shallow,5.0-5.9,0
+us6000pgtj,2025-01-01T08:09:47.701Z,"13 km NW of Āwash, Ethiopia",5.0,10.0,9.0855,40.0976,MWW,reviewed,2025-01-01,1,Shallow,5.0-5.9,0
+us6000pgu0,2025-01-01T09:39:42.334Z,"64 km NW of Rabaul, Papua New Guinea",5.0,10.0,-3.8338,151.7147,MWW,reviewed,2025-01-01,1,Shallow,5.0-5.9,0
+us6000pgup,2025-01-01T12:26:22.490Z,"74 km NW of Rabaul, Papua New Guinea",5.1,10.0,-3.7219,151.6971,MWW,reviewed,2025-01-01,1,Shallow,5.0-5.9,0
+us6000pgx1,2025-01-01T18:27:51.182Z,southeast of Easter Island,5.3,10.0,-36.1244,-100.6636,MWW,reviewed,2025-01-01,1,Shallow,5.0-5.9,0
+us6000pgy5,2025-01-01T21:27:41.595Z,southern Mid-Atlantic Ridge,5.2,10.0,-42.4343,-16.0574,MB,reviewed,2025-01-01,1,Shallow,5.0-5.9,0
+us6000pgz5,2025-01-02T01:11:04.639Z,"111 km E of ‘Ohonua, Tonga",5.1,10.0,-21.3225,-173.8784,MB,reviewed,2025-01-02,2,Shallow,5.0-5.9,0
+us6000pgzq,2025-01-02T02:54:17.931Z,Balleny Islands region,5.5,10.0,-62.3342,155.7048,MWW,reviewed,2025-01-02,2,Shallow,5.0-5.9,0
+us6000ph0e,2025-01-02T05:32:23.434Z,"110 km SE of Modisi, Indonesia",5.1,56.271,-0.2006,125.1945,MB,reviewed,2025-01-02,2,Shallow,5.0-5.9,0
+us6000ph16,2025-01-02T07:06:39.333Z,"72 km NW of Rabaul, Papua New Guinea",5.4,10.0,-3.7199,151.7189,MWW,reviewed,2025-01-02,2,Shallow,5.0-5.9,0
+us6000ph1c,2025-01-02T07:41:30.364Z,"33 km N of Āwash, Ethiopia",5.1,10.0,9.2824,40.1383,MWW,reviewed,2025-01-02,2,Shallow,5.0-5.9,0
+us6000ph9f,2025-01-02T15:57:07.193Z,"66 km WNW of Rabaul, Papua New Guinea",5.0,19.054,-3.9094,151.6398,MWW,reviewed,2025-01-02,2,Shallow,5.0-5.9,0
+us6000phb3,2025-01-02T21:18:26.833Z,"52 km NNE of Āwash, Ethiopia",5.4,10.0,9.4426,40.2761,MWW,reviewed,2025-01-02,2,Shallow,5.0-5.9,0
+us6000phc9,2025-01-03T01:47:28.923Z,"71 km NW of Rabaul, Papua New Guinea",5.1,10.0,-3.7423,151.7104,MWW,reviewed,2025-01-03,3,Shallow,5.0-5.9,0
+us6000phl5,2025-01-03T14:27:16.790Z,"19 km NW of Metahāra, Ethiopia",5.2,10.0,9.0119,39.7855,MWW,reviewed,2025-01-03,3,Shallow,5.0-5.9,0
+us6000phnz,2025-01-03T17:01:46.324Z,"45 km NNE of Āwash, Ethiopia",5.5,10.0,9.3575,40.3457,MWW,reviewed,2025-01-03,3,Shallow,5.0-5.9,0
+us6000phr5,2025-01-03T22:55:26.242Z,Southwest Indian Ridge,5.0,10.0,-27.9633,63.4991,MWW,reviewed,2025-01-03,3,Shallow,5.0-5.9,0
+us6000phrk,2025-01-04T00:52:21.078Z,"52 km N of Āwash, Ethiopia",5.7,8.0,9.4591,40.1219,MWW,reviewed,2025-01-04,4,Shallow,5.0-5.9,0
+us6000phw1,2025-01-04T20:05:45.606Z,"35 km N of Āwash, Ethiopia",5.0,10.0,9.2988,40.1365,MB,reviewed,2025-01-04,4,Shallow,5.0-5.9,0
+us6000phws,2025-01-04T22:23:37.252Z,"7 km E of Lakatoro, Vanuatu",5.3,36.934,-16.1014,167.4828,MWW,reviewed,2025-01-04,4,Shallow,5.0-5.9,0
+us6000pi09,2025-01-05T17:18:45.784Z,"56 km SSE of La Libertad, El Salvador",6.2,46.0,13.0007,-89.1775,MWW,reviewed,2025-01-05,5,Shallow,6.0+,1
+us6000pi0k,2025-01-05T17:24:43.116Z,"73 km NW of Rabaul, Papua New Guinea",5.0,10.0,-3.7391,151.6914,MWW,reviewed,2025-01-05,5,Shallow,5.0-5.9,0
+us6000pi67,2025-01-06T15:26:46.849Z,Tibetan Plateau,5.2,10.0,33.4298,87.0306,MB,reviewed,2025-01-06,6,Shallow,5.0-5.9,0
+us6000pi7a,2025-01-06T16:44:39.772Z,"113 km E of Hasaki, Japan",5.1,10.0,35.8134,142.081,MWW,reviewed,2025-01-06,6,Shallow,5.0-5.9,0
+us6000pi7c,2025-01-06T16:59:50.092Z,"77 km SSW of Fīrūzābād, Iran",5.2,10.0,28.1592,52.3922,MWW,reviewed,2025-01-06,6,Shallow,5.0-5.9,0
+us6000pi8v,2025-01-06T21:20:45.820Z,"43 km WSW of Port-Vila, Vanuatu",5.0,35.0,-17.9111,167.9443,MWW,reviewed,2025-01-06,6,Shallow,5.0-5.9,0
+us6000pi9w,2025-01-07T01:05:16.734Z,2025 Southern Tibetan Plateau Earthquake,7.1,10.0,28.6036,87.3781,MWW,reviewed,2025-01-07,7,Shallow,6.0+,1
+us6000pks1,2025-01-07T01:09:13.529Z,"96 km NNE of Lobuche, Nepal",5.4,10.0,28.7537,87.1968,MB,reviewed,2025-01-07,7,Shallow,5.0-5.9,0
+us6000pks6,2025-01-07T01:10:54.880Z,"100 km NNE of Lobuche, Nepal",5.2,10.0,28.8057,87.1343,MB,reviewed,2025-01-07,7,Shallow,5.0-5.9,0
+us6000pia7,2025-01-07T01:13:27.197Z,Southern Tibetan Plateau,5.2,10.0,28.4421,87.4659,MB,reviewed,2025-01-07,7,Shallow,5.0-5.9,0
+us6000pkpp,2025-01-07T01:14:42.239Z,"83 km NE of Lobuche, Nepal",5.2,10.0,28.5282,87.356,MB,reviewed,2025-01-07,7,Shallow,5.0-5.9,0
+us6000piak,2025-01-07T01:24:25.911Z,Southern Tibetan Plateau,5.0,10.0,28.4845,87.4575,MB,reviewed,2025-01-07,7,Shallow,5.0-5.9,0
+us6000piar,2025-01-07T01:37:13.647Z,Southern Tibetan Plateau,5.0,10.0,28.7969,87.2321,MB,reviewed,2025-01-07,7,Shallow,5.0-5.9,0
+us6000pifb,2025-01-07T16:38:59.524Z,Mid-Indian Ridge,5.2,10.0,-37.6508,77.9555,MWW,reviewed,2025-01-07,7,Shallow,5.0-5.9,0
+us6000pifl,2025-01-07T17:52:21.671Z,"38 km NNW of Komodo, Indonesia",5.0,10.0,-8.2744,119.3325,MB,reviewed,2025-01-07,7,Shallow,5.0-5.9,0
+us6000pihw,2025-01-08T00:53:28.175Z,"12 km WNW of Āwash, Ethiopia",5.3,10.0,9.0271,40.0639,MWW,reviewed,2025-01-08,8,Shallow,5.0-5.9,0
+us6000piij,2025-01-08T03:51:21.676Z,Southern Tibetan Plateau,5.0,10.0,28.4359,87.3648,MB,reviewed,2025-01-08,8,Shallow,5.0-5.9,0
+us6000pijd,2025-01-08T07:44:22.866Z,"Southern Qinghai, China",5.5,10.0,34.8006,97.4685,MWW,reviewed,2025-01-08,8,Shallow,5.0-5.9,0
+us6000piks,2025-01-08T14:15:59.970Z,Reykjanes Ridge,5.0,10.0,53.1123,-35.0308,MB,reviewed,2025-01-08,8,Shallow,5.0-5.9,0
+us6000piqu,2025-01-08T21:31:26.393Z,Drake Passage,5.3,10.0,-59.8945,-61.3142,MWW,reviewed,2025-01-08,8,Shallow,5.0-5.9,0
+us6000pisp,2025-01-09T02:43:58.720Z,"93 km SW of Port-Vila, Vanuatu",5.0,10.0,-18.2902,167.6443,MWW,reviewed,2025-01-09,9,Shallow,5.0-5.9,0
+us6000pj2q,2025-01-10T01:34:40.147Z,"81 km WNW of Pangai, Tonga",5.3,11.931,-19.6161,-175.0999,MB,reviewed,2025-01-10,10,Shallow,5.0-5.9,0
+us6000pj4s,2025-01-10T08:14:32.949Z,"31 km SSW of Bahía Solano, Colombia",5.6,18.0,5.9461,-77.4683,MWW,reviewed,2025-01-10,10,Shallow,5.0-5.9,0
+us6000pj66,2025-01-10T14:31:33.406Z,southeast of Easter Island,5.2,10.0,-35.9604,-102.8916,MWW,reviewed,2025-01-10,10,Shallow,5.0-5.9,0
+us6000pjby,2025-01-11T00:19:00.999Z,"39 km NNW of Āwash, Ethiopia",5.2,10.0,9.3085,40.0117,MWW,reviewed,2025-01-11,11,Shallow,5.0-5.9,0
+us6000pjfb,2025-01-11T15:19:44.936Z,"19 km NNE of Metahāra, Ethiopia",5.2,10.0,9.0553,39.9906,MWW,reviewed,2025-01-11,11,Shallow,5.0-5.9,0
+us6000pjg2,2025-01-11T20:13:28.437Z,"74 km ESE of Hihifo, Tonga",5.1,35.0,-16.2385,-173.1676,MB,reviewed,2025-01-11,11,Shallow,5.0-5.9,0
+us6000pjg3,2025-01-11T20:21:15.676Z,south of the Kermadec Islands,5.0,10.0,-32.4958,-177.7964,MB,reviewed,2025-01-11,11,Shallow,5.0-5.9,0
+us6000pjig,2025-01-12T08:32:49.944Z,"18 km SE of Aquila, Mexico",6.2,39.0,18.5019,-103.3631,MWW,reviewed,2025-01-12,12,Shallow,6.0+,1
+us6000pjn2,2025-01-13T07:08:04.121Z,"53 km N of Lae, Papua New Guinea",5.0,67.616,-6.2425,146.9358,MWW,reviewed,2025-01-13,13,Shallow,5.0-5.9,0
+us6000pjnv,2025-01-13T11:41:09.141Z,"23 km SW of Burias, Philippines",5.0,37.472,5.5763,125.0964,MB,reviewed,2025-01-13,13,Shallow,5.0-5.9,0
+us6000pjny,2025-01-13T12:19:32.252Z,"15 km SE of Miyazaki, Japan",6.8,39.0,31.8326,131.5525,MWW,reviewed,2025-01-13,13,Shallow,6.0+,1
+us6000pjp4,2025-01-13T12:24:06.542Z,central Mid-Atlantic Ridge,5.4,10.0,7.1442,-35.2157,MWW,reviewed,2025-01-13,13,Shallow,5.0-5.9,0
+us6000pjp8,2025-01-13T12:54:37.585Z,"111 km WSW of Abepura, Indonesia",5.0,51.782,-2.8165,139.6574,MB,reviewed,2025-01-13,13,Shallow,5.0-5.9,0
+us6000pjp9,2025-01-13T12:57:37.995Z,Southern Tibetan Plateau,5.0,10.0,28.405,87.3079,MB,reviewed,2025-01-13,13,Shallow,5.0-5.9,0
+us6000pjpb,2025-01-13T12:58:22.257Z,Southern Tibetan Plateau,5.1,10.0,28.4815,87.4058,MB,reviewed,2025-01-13,13,Shallow,5.0-5.9,0
+us6000pjqa,2025-01-13T16:14:57.255Z,"24 km ESE of Takanabe, Japan",5.2,40.319,32.0119,131.7181,MB,reviewed,2025-01-13,13,Shallow,5.0-5.9,0
+us6000pjqv,2025-01-13T17:52:08.992Z,Southwest Indian Ridge,5.0,10.0,-31.5501,57.9047,MB,reviewed,2025-01-13,13,Shallow,5.0-5.9,0
+us6000pjw8,2025-01-14T08:05:21.537Z,"115 km SSE of Akureyri, Iceland",5.2,10.0,64.6751,-17.4925,MWW,reviewed,2025-01-14,14,Shallow,5.0-5.9,0
+us6000pjx0,2025-01-14T14:09:23.297Z,central East Pacific Rise,5.2,10.0,-4.5162,-104.9945,MWW,reviewed,2025-01-14,14,Shallow,5.0-5.9,0
+us6000pjx5,2025-01-14T14:55:56.553Z,"19 km SE of Metahāra, Ethiopia",5.0,10.0,8.7904,40.0596,MB,reviewed,2025-01-14,14,Shallow,5.0-5.9,0
+us6000pjxl,2025-01-14T17:12:39.509Z,"43 km ENE of Nichinan, Japan",5.3,37.94,31.7088,131.8103,MWW,reviewed,2025-01-14,14,Shallow,5.0-5.9,0
+us6000pjym,2025-01-14T19:02:04.457Z,central Mid-Atlantic Ridge,5.6,10.0,7.2664,-35.4561,MWW,reviewed,2025-01-14,14,Shallow,5.0-5.9,0
+us6000pk28,2025-01-15T02:08:39.540Z,"30 km ESE of Vanimo, Papua New Guinea",5.0,16.416,-2.7914,141.5504,MB,reviewed,2025-01-15,15,Shallow,5.0-5.9,0
+us6000pk2k,2025-01-15T04:20:47.191Z,"Kermadec Islands, New Zealand",5.1,40.572,-30.5465,-178.0407,MWW,reviewed,2025-01-15,15,Shallow,5.0-5.9,0
+us6000pk50,2025-01-15T12:06:36.533Z,South Sandwich Islands region,5.1,10.0,-55.7231,-29.3834,MB,reviewed,2025-01-15,15,Shallow,5.0-5.9,0
+us6000pk9u,2025-01-15T21:37:01.080Z,"26 km SE of Lata, Solomon Islands",5.7,42.0,-10.8585,165.9976,MWW,reviewed,2025-01-15,15,Shallow,5.0-5.9,0
+us6000pkeg,2025-01-16T13:27:32.356Z,"147 km S of Isangel, Vanuatu",5.0,28.656,-20.8697,169.2452,MWW,reviewed,2025-01-16,16,Shallow,5.0-5.9,0
+us6000pkla,2025-01-17T01:10:18.502Z,southern Mid-Atlantic Ridge,5.0,10.0,-25.3379,-13.7576,MB,reviewed,2025-01-17,17,Shallow,5.0-5.9,0
+us6000pkld,2025-01-17T08:55:52.080Z,"4 km NNE of Talacogon, Philippines",5.0,10.0,8.4942,125.8032,MB,reviewed,2025-01-17,17,Shallow,5.0-5.9,0
+us6000pksw,2025-01-17T18:21:56.835Z,"87 km SW of Panguna, Papua New Guinea",5.0,10.0,-6.9158,154.9649,MWW,reviewed,2025-01-17,17,Shallow,5.0-5.9,0
+us6000pkwy,2025-01-18T08:37:46.200Z,"106 km SW of Ternate, Indonesia",5.1,57.508,0.077,126.7355,MB,reviewed,2025-01-18,18,Shallow,5.0-5.9,0
+us6000pkzc,2025-01-18T19:31:29.159Z,"65 km NE of Yonakuni, Japan",5.0,10.0,24.9047,123.4363,MWW,reviewed,2025-01-18,18,Shallow,5.0-5.9,0
+us6000pkzg,2025-01-18T19:44:18.024Z,"69 km NE of Yonakuni, Japan",5.0,10.0,24.9397,123.4511,MWW,reviewed,2025-01-18,18,Shallow,5.0-5.9,0
+us6000pl09,2025-01-18T23:15:38.446Z,Macquarie Island region,5.0,10.0,-58.5247,158.36,MB,reviewed,2025-01-18,18,Shallow,5.0-5.9,0
+us6000pl6c,2025-01-20T05:57:10.327Z,"217 km SW of Port Blair, India",5.0,10.0,10.0412,91.6307,MB,reviewed,2025-01-20,20,Shallow,5.0-5.9,0
+us6000pl6q,2025-01-20T08:38:42.816Z,"62 km S of Lata, Solomon Islands",5.5,36.358,-11.2826,165.8611,MWW,reviewed,2025-01-20,20,Shallow,5.0-5.9,0
+us6000pl7f,2025-01-20T11:20:36.839Z,"Nicobar Islands, India region",5.3,10.0,7.4323,91.5683,MWW,reviewed,2025-01-20,20,Shallow,5.0-5.9,0
+us7000pa2l,2025-01-20T14:46:13.061Z,Easter Island region,5.2,10.0,-23.9012,-111.7931,MB,reviewed,2025-01-20,20,Shallow,5.0-5.9,0
+us6000pl89,2025-01-20T14:49:37.811Z,Easter Island region,5.3,10.0,-23.793,-112.0023,MWW,reviewed,2025-01-20,20,Shallow,5.0-5.9,0
+us6000pl8h,2025-01-20T16:17:26.812Z,"10 km NE of Yujing, Taiwan",6.0,16.0,23.1816,120.5448,MWW,reviewed,2025-01-20,20,Shallow,6.0+,1
+us6000pl8l,2025-01-20T16:26:24.700Z,"2 km WNW of Yujing, Taiwan",5.1,10.0,23.134,120.4374,MB,reviewed,2025-01-20,20,Shallow,5.0-5.9,0
+us6000plbf,2025-01-20T21:03:11.864Z,Southern Tibetan Plateau,5.0,10.0,28.3855,87.5651,MB,reviewed,2025-01-20,20,Shallow,5.0-5.9,0
+us6000pld9,2025-01-21T05:13:36.180Z,southern Mid-Atlantic Ridge,5.2,10.0,-27.7265,-13.1569,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plde,2025-01-21T05:36:11.488Z,southern Mid-Atlantic Ridge,5.1,10.0,-27.4672,-13.3529,MB,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000pldh,2025-01-21T06:05:14.046Z,southern Mid-Atlantic Ridge,5.5,10.0,-27.5196,-13.4234,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plei,2025-01-21T10:57:24.197Z,"94 km NW of Rabaul, Papua New Guinea",5.2,10.0,-3.6903,151.4789,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plel,2025-01-21T11:15:29.924Z,"83 km NW of Rabaul, Papua New Guinea",5.5,10.0,-3.7665,151.551,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plew,2025-01-21T11:55:03.769Z,"126 km S of Unalaska, Alaska",5.2,10.0,52.7426,-166.6507,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plfb,2025-01-21T13:40:17.709Z,"134 km ESE of La Rivera, Mexico",5.3,10.0,23.3555,-108.2944,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plh9,2025-01-21T18:48:21.736Z,"71 km SSE of Hengchun, Taiwan",5.1,11.338,21.4057,121.0111,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plhj,2025-01-21T20:00:51.944Z,"173 km SE of Lorengau, Papua New Guinea",5.3,10.0,-3.0273,148.4775,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plhn,2025-01-21T20:38:43.257Z,"4 km SW of Behram, Turkey",5.0,5.618,39.4605,26.2965,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000pli7,2025-01-21T21:44:48.844Z,"19 km NW of Āwash, Ethiopia",5.1,10.0,9.1223,40.0616,MWW,reviewed,2025-01-21,21,Shallow,5.0-5.9,0
+us6000plk7,2025-01-22T09:47:50.724Z,"107 km NE of Tadine, New Caledonia",5.0,10.0,-20.8169,168.5583,MB,reviewed,2025-01-22,22,Shallow,5.0-5.9,0
+us6000plnf,2025-01-22T18:26:08.550Z,southeast Indian Ridge,5.3,10.0,-42.0886,88.2975,MWW,reviewed,2025-01-22,22,Shallow,5.0-5.9,0
+us6000plql,2025-01-22T23:39:46.093Z,"3 km NNW of San Francisco, Philippines",5.7,9.0,10.0899,125.1492,MWW,reviewed,2025-01-22,22,Shallow,5.0-5.9,0
+us6000plrc,2025-01-23T03:41:16.038Z,"8 km E of Siocon, Philippines",5.4,62.013,7.7025,122.2079,MWW,reviewed,2025-01-23,23,Shallow,5.0-5.9,0
+us6000plrr,2025-01-23T05:22:53.957Z,"14 km N of Metahāra, Ethiopia",5.0,10.0,9.0286,39.9173,MB,reviewed,2025-01-23,23,Shallow,5.0-5.9,0
+us6000plzg,2025-01-24T04:26:55.449Z,West Chile Rise,5.0,10.0,-41.4878,-86.0291,MB,reviewed,2025-01-24,24,Shallow,5.0-5.9,0
+us6000pm5y,2025-01-24T18:26:51.860Z,"150 km S of Kavieng, Papua New Guinea",5.7,10.0,-3.9381,150.7581,MWW,reviewed,2025-01-24,24,Shallow,5.0-5.9,0
+us6000pmaf,2025-01-25T11:49:17.031Z,"14 km NNW of Yujing, Taiwan",5.1,10.0,23.2435,120.3972,MWW,reviewed,2025-01-25,25,Shallow,5.0-5.9,0
+us6000pmct,2025-01-25T23:38:52.789Z,"2 km SW of Yujing, Taiwan",5.2,10.0,23.1079,120.4471,MWW,reviewed,2025-01-25,25,Shallow,5.0-5.9,0
+us6000pme3,2025-01-26T06:13:38.139Z,"24 km W of Port-Vila, Vanuatu",5.3,47.197,-17.7001,168.0872,MWW,reviewed,2025-01-26,26,Shallow,5.0-5.9,0
+us6000pmfn,2025-01-26T13:37:31.811Z,"96 km E of Petropavlovsk-Kamchatsky, Russia",5.1,56.129,53.1558,160.054,MWW,reviewed,2025-01-26,26,Shallow,5.0-5.9,0
+us6000pmgl,2025-01-26T21:22:39.188Z,"122 km NW of Gizo, Solomon Islands",5.0,35.0,-7.4257,155.9675,MB,reviewed,2025-01-26,26,Shallow,5.0-5.9,0
+us6000pmgt,2025-01-26T22:39:13.301Z,"86 km SSW of Unalaska, Alaska",5.6,59.0,53.2062,-167.2003,MWW,reviewed,2025-01-26,26,Shallow,5.0-5.9,0
+us6000pmhf,2025-01-27T00:18:49.485Z,"71 km ENE of Donggang, Taiwan",5.0,10.0,22.7251,121.0882,MB,reviewed,2025-01-27,27,Shallow,5.0-5.9,0
+us6000pmix,2025-01-27T06:55:03.657Z,"24 km W of Port-Vila, Vanuatu",5.1,35.0,-17.7376,168.0815,MWW,reviewed,2025-01-27,27,Shallow,5.0-5.9,0
+us6000pmpi,2025-01-28T00:29:10.021Z,southeast of Easter Island,5.1,10.0,-41.1647,-90.539,MWW,reviewed,2025-01-28,28,Shallow,5.0-5.9,0
+us6000pmpq,2025-01-28T00:59:48.054Z,southeast of Easter Island,5.6,10.0,-41.1978,-90.224,MWW,reviewed,2025-01-28,28,Shallow,5.0-5.9,0
+us6000pmqh,2025-01-28T05:09:28.930Z,"58 km S of Paracas, Peru",5.0,12.355,-14.3941,-76.2983,MWW,reviewed,2025-01-28,28,Shallow,5.0-5.9,0
+us6000pmqw,2025-01-28T06:52:38.866Z,Kermadec Islands region,5.8,13.0,-28.0098,-176.486,MWW,reviewed,2025-01-28,28,Shallow,5.0-5.9,0
+us6000pmrw,2025-01-28T10:23:33.946Z,"Kermadec Islands, New Zealand",5.2,62.824,-30.3993,-178.067,MB,reviewed,2025-01-28,28,Shallow,5.0-5.9,0
+us6000pmru,2025-01-28T10:26:32.394Z,"22 km NE of Kopuaranga, New Zealand",5.2,46.425,-40.7113,175.886,MB,reviewed,2025-01-28,28,Shallow,5.0-5.9,0
+us7000p9p7,2025-01-28T21:06:28.350Z,"13 km N of Neiafu, Tonga",5.0,38.759,-18.5354,-173.964,MB,reviewed,2025-01-28,28,Shallow,5.0-5.9,0
+us7000p9qm,2025-01-29T00:50:41.149Z,"71 km W of Kendari, Indonesia",5.0,10.08,-3.9642,121.8691,MWW,reviewed,2025-01-29,29,Shallow,5.0-5.9,0
+us7000p9qx,2025-01-29T01:32:59.462Z,South Atlantic Ocean,5.2,10.0,-53.41,-41.5824,MWW,reviewed,2025-01-29,29,Shallow,5.0-5.9,0
+us7000p9yj,2025-01-30T02:11:53.748Z,"12 km ENE of Yujing, Taiwan",5.1,10.0,23.1643,120.5775,MWW,reviewed,2025-01-30,30,Shallow,5.0-5.9,0
+us7000p9yk,2025-01-30T02:18:23.443Z,"128 km SE of Sanana, Indonesia",5.1,10.0,-2.8186,126.848,MB,reviewed,2025-01-30,30,Shallow,5.0-5.9,0
+ak0251doqqfp,2025-01-30T04:40:08.488Z,"13 km WSW of Takotna, Alaska",5.2,10.4,62.9564,-156.323,MWW,reviewed,2025-01-30,30,Shallow,5.0-5.9,0
+us7000p9zz,2025-01-30T07:16:17.282Z,"12 km ENE of Yujing, Taiwan",5.0,10.0,23.163,120.5711,MB,reviewed,2025-01-30,30,Shallow,5.0-5.9,0
+us7000pa8p,2025-01-31T09:04:50.646Z,central Mid-Atlantic Ridge,5.7,10.0,0.4304,-25.1449,MWW,reviewed,2025-01-31,31,Shallow,5.0-5.9,0
+us7000pa9d,2025-01-31T11:03:41.859Z,"58 km SSE of Blangpidie, Indonesia",5.7,53.0,3.2918,97.1235,MWW,reviewed,2025-01-31,31,Shallow,5.0-5.9,0
+us7000paai,2025-01-31T12:04:10.579Z,"145 km E of Kirakira, Solomon Islands",5.4,10.0,-10.5642,163.2435,MWW,reviewed,2025-01-31,31,Shallow,5.0-5.9,0
+us7000pabn,2025-01-31T15:58:07.004Z,"Kermadec Islands, New Zealand",5.0,10.0,-30.7211,-177.9371,MB,reviewed,2025-01-31,31,Shallow,5.0-5.9,0
+us7000pahy,2025-01-31T23:02:28.845Z,"32 km W of Archidona, Ecuador",5.5,8.0,-0.8609,-78.0956,MWW,reviewed,2025-01-31,31,Shallow,5.0-5.9,0

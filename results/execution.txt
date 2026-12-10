@@ -1,0 +1,10 @@
+SIS 2 | Earthquake pipeline | Tursyn Nurbolat
+API: 655 real earthquake records (saved_api_snapshot)
+Kafka Producer: acknowledged 655 messages; offsets 655..1309
+Kafka Consumer: received 655 messages; SHA-256 matches
+Pandera: 655 valid, 0 invalid; negative tests 3/3 rejected
+Cleaning: 655 rows; duplicates removed=0; shallow M5+=127
+SQLite: 655 rows; second load adds 0; all values match; integrity=ok
+EDA: 3 figures from SQLite; mean magnitude=4.78; busiest date=2025-01-07
+VERIFIED: 12/12 checks passed
+Counts: collected=655, published=655, consumed=655, valid=655, invalid=0, cleaned=655, stored=655

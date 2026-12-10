@@ -1,0 +1,28 @@
+{
+  "run_id": "ad87f0dc-6614-4a39-b967-a93745832eca",
+  "checks": {
+    "at_least_200_records": true,
+    "same_run_id": true,
+    "kafka_counts_match": true,
+    "kafka_contents_match": true,
+    "validation_counts_balance": true,
+    "cleaning_counts_balance": true,
+    "stored_count_matches": true,
+    "database_has_unique_ids": true,
+    "database_all_values_match_csv": true,
+    "database_unchanged_after_second_load": true,
+    "sqlite_integrity_ok": true,
+    "three_negative_tests_detected": true
+  },
+  "passed": 12,
+  "total": 12,
+  "counts": {
+    "collected": 655,
+    "published": 655,
+    "consumed": 655,
+    "valid": 655,
+    "invalid": 0,
+    "cleaned": 655,
+    "stored": 655
+  }
+}

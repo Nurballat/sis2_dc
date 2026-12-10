@@ -1,0 +1,11 @@
+test_bool_and_numeric_string_are_rejected (test_validation.ValidationTests.test_bool_and_numeric_string_are_rejected) ... ok
+test_impossible_and_outside_dates (test_validation.ValidationTests.test_impossible_and_outside_dates) ... ok
+test_nonfinite_values_rejected (test_validation.ValidationTests.test_nonfinite_values_rejected) ... ok
+test_optional_place_can_be_missing (test_validation.ValidationTests.test_optional_place_can_be_missing) ... ok
+test_real_sample (test_validation.ValidationTests.test_real_sample) ... ok
+test_required_column_cannot_be_missing (test_validation.ValidationTests.test_required_column_cannot_be_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.046s
+
+OK

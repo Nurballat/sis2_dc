@@ -1,0 +1,31 @@
+SELECT COUNT(*) AS stored_events FROM earthquakes;
+stored_events
+655
+
+SELECT COUNT(DISTINCT event_id) AS unique_events FROM earthquakes;
+unique_events
+655
+
+SELECT depth_group, COUNT(*) AS events, ROUND(AVG(magnitude), 3) AS mean_magnitude
+FROM earthquakes GROUP BY depth_group ORDER BY events DESC;
+depth_group | events | mean_magnitude
+Shallow | 533 | 4.779
+Intermediate | 97 | 4.749
+Deep | 25 | 4.816
+
+SELECT event_id, date, place, magnitude, depth_km
+FROM earthquakes ORDER BY magnitude DESC, event_id LIMIT 5;
+event_id | date | place | magnitude | depth_km
+us6000pi9w | 2025-01-07 | 2025 Southern Tibetan Plateau Earthquake | 7.1 | 10.0
+us6000pjny | 2025-01-13 | 15 km SE of Miyazaki, Japan | 6.8 | 39.0
+us6000pi09 | 2025-01-05 | 56 km SSE of La Libertad, El Salvador | 6.2 | 46.0
+us6000pjig | 2025-01-12 | 18 km SE of Aquila, Mexico | 6.2 | 39.0
+us6000pgv4 | 2025-01-01 | South Sandwich Islands region | 6.1 | 70.0
+
+SELECT event_id, COUNT(*) AS copies FROM earthquakes
+GROUP BY event_id HAVING COUNT(*) > 1;
+event_id | copies
+
+PRAGMA integrity_check;
+integrity_check
+ok

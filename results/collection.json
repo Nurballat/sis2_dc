@@ -1,0 +1,19 @@
+{
+  "run_id": "ad87f0dc-6614-4a39-b967-a93745832eca",
+  "collected": 655,
+  "mode": "saved_api_snapshot",
+  "records_sha256": "e41a043a406a320665cd140404611b4345a998d13e049bca8ad35dba7e2bfcf1",
+  "source": {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-01-01T00%3A00%3A00&endtime=2025-01-31T23%3A59%3A59.999&minmagnitude=4.5&eventtype=earthquake&orderby=time-asc",
+    "parameters": {
+      "format": "geojson",
+      "starttime": "2025-01-01T00:00:00",
+      "endtime": "2025-01-31T23:59:59.999",
+      "minmagnitude": 4.5,
+      "eventtype": "earthquake",
+      "orderby": "time-asc"
+    },
+    "retrieved_utc": "2026-12-09T11:08:54.455724+00:00",
+    "sha256": "3b8acfb9d8cb8d4fe45cb30898df25366d64c4393baa9a3ae6e3307ae711a411"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "ad87f0dc-6614-4a39-b967-a93745832eca",
+  "published": 655,
+  "topic": "nurbolat-earthquakes-2025",
+  "broker": "127.0.0.1:19092",
+  "partition": 0,
+  "first_offset": 655,
+  "last_offset": 1309,
+  "records_sha256": "e41a043a406a320665cd140404611b4345a998d13e049bca8ad35dba7e2bfcf1"
+}

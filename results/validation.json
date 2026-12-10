@@ -1,0 +1,17 @@
+{
+  "run_id": "ad87f0dc-6614-4a39-b967-a93745832eca",
+  "received": 655,
+  "valid": 655,
+  "invalid": 0,
+  "missing_values": {
+    "event_id": 0,
+    "time_utc": 0,
+    "place": 0,
+    "magnitude": 0,
+    "depth_km": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "mag_type": 0,
+    "status": 0
+  }
+}

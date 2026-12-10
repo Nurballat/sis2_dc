@@ -1,0 +1,4 @@
+java version "17.0.12" 2024-07-16 LTS
+[2026-12-09 16:13:02,153] INFO Kafka version: 3.9.1 (org.apache.kafka.common.utils.AppInfoParser)
+[2026-12-09 16:13:02,153] INFO Kafka commitId: f745dfdcee2b9851 (org.apache.kafka.common.utils.AppInfoParser)
+[2026-12-09 16:13:02,153] INFO [KafkaRaftServer nodeId=1] Kafka Server started (kafka.server.KafkaRaftServer)

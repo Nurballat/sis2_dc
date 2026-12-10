@@ -1,0 +1,4 @@
+event_id,time_utc,place,magnitude,depth_km,latitude,longitude,mag_type,status
+us6000pjqz,2025-01-01T01:46:59.538Z,"67 km WNW of Rabaul, Papua New Guinea",-2.0,10.0,-3.8682,151.6536,mb,reviewed
+us6000pjr1,2025-01-99T12:00:00.000Z,"71 km WNW of Rabaul, Papua New Guinea",4.5,10.0,-3.8521,151.6207,mb,reviewed
+us6000pgs0,2025-01-01T03:27:56.593Z,"26 km NW of Āwash, Ethiopia",4.5,10.0,150.0,40.0071,mb,reviewed

@@ -1,0 +1,10 @@
+{
+  "created": 3,
+  "rejected": 3,
+  "excluded_from_database": true,
+  "cases": [
+    "negative magnitude",
+    "impossible date",
+    "latitude out of range"
+  ]
+}
